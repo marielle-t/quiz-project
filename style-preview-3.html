@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 3 – Bold & Dramatic</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;900&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: #0a0a0a;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #111111;
+      border-radius: 2px;
+      padding: 48px;
+      max-width: 540px;
+      width: 100%;
+      border: 1px solid #222;
+    }
+    .tag {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: #ef4444;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 38px;
+      font-weight: 900;
+      color: #ffffff;
+      margin-bottom: 36px;
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+    }
+    .option {
+      border: 1px solid #2a2a2a;
+      padding: 18px 20px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      font-size: 15px;
+      color: #9ca3af;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      transition: all 0.15s;
+      letter-spacing: 0.3px;
+    }
+    .option:hover { border-color: #ef4444; color: #ffffff; background: #1a1a1a; }
+    .option.selected { border-color: #ef4444; color: #ffffff; background: #1a0a0a; }
+    .num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: #ef4444;
+      min-width: 20px;
+    }
+    .progress {
+      margin-top: 36px;
+      display: flex;
+      gap: 4px;
+    }
+    .seg { height: 3px; flex: 1; background: #2a2a2a; }
+    .seg.done { background: #ef4444; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="tag">⚡ Style 3 — Bold & Dramatic</div>
+    <h1>What does your ideal Saturday morning look like?</h1>
+    <div class="option selected"><span class="num">A</span> Up at 5am, headlamp on, 20 miles before breakfast</div>
+    <div class="option"><span class="num">B</span> Racing through city streets with thousands of others</div>
+    <div class="option"><span class="num">C</span> A group run, then brunch — obviously</div>
+    <div class="option"><span class="num">D</span> A crisp 13.1 and home by noon</div>
+    <div class="progress">
+      <div class="seg done"></div>
+      <div class="seg done"></div>
+      <div class="seg done"></div>
+      <div class="seg"></div>
+      <div class="seg"></div>
+      <div class="seg"></div>
+    </div>
+  </div>
+</body>
+</html>

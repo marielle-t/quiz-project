@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style 4 – Warm & Earthy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Source+Sans+3:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      background: linear-gradient(160deg, #fdf6ec 0%, #f0e8d8 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #fffdf9;
+      border-radius: 16px;
+      padding: 44px;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 4px 24px rgba(120, 80, 40, 0.1);
+      border: 1px solid #e8d9c4;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 500;
+      color: #b08050;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-family: 'Lora', serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: #3d2b1a;
+      margin-bottom: 28px;
+      line-height: 1.4;
+    }
+    .option {
+      border: 2px solid #e8d9c4;
+      border-radius: 10px;
+      padding: 15px 18px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      font-size: 15px;
+      color: #6b4c30;
+      font-weight: 400;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.2s;
+      background: white;
+    }
+    .option:hover { border-color: #c4895a; background: #fdf0e4; color: #3d2b1a; }
+    .option.selected { border-color: #c4895a; background: #fdf0e4; color: #3d2b1a; font-weight: 500; }
+    .dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid #d4b896;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .option.selected .dot { border-color: #c4895a; background: #c4895a; }
+    .option.selected .dot::after {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+    }
+    .footer {
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .progress-bar { flex: 1; height: 4px; background: #e8d9c4; border-radius: 2px; margin-right: 14px; }
+    .progress-fill { height: 100%; width: 50%; background: #c4895a; border-radius: 2px; }
+    .progress-label { font-size: 12px; color: #b08050; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="eyebrow">🌿 Style 4 — Warm & Earthy · Question 3 of 6</div>
+    <h1>What does your ideal Saturday morning look like?</h1>
+    <div class="option selected">
+      <div class="dot"></div>
+      Up at 5am, headlamp on, 20 miles before breakfast
+    </div>
+    <div class="option">
+      <div class="dot"></div>
+      Racing through city streets with thousands of others
+    </div>
+    <div class="option">
+      <div class="dot"></div>
+      A group run, then brunch — obviously
+    </div>
+    <div class="option">
+      <div class="dot"></div>
+      A crisp 13.1 and home by noon
+    </div>
+    <div class="footer">
+      <div class="progress-bar"><div class="progress-fill"></div></div>
+      <div class="progress-label">3 of 6</div>
+    </div>
+  </div>
+</body>
+</html>
